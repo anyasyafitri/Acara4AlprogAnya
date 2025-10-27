@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!-- Deklarasi tipe dokumen HTML5 -->
+
+<html lang="id">
+<!-- Elemen utama yang membungkus seluruh halaman HTML -->
+<!-- Atribut lang="id" menunjukkan bahwa bahasa halaman adalah Bahasa Indonesia -->
+
+<head>
+    <!-- Bagian kepala halaman, berisi informasi metadata dan pengaturan tampilan -->
+    
+    <meta charset="UTF-8">
+    <!-- Menentukan karakter encoding UTF-8 agar teks tampil dengan benar -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Agar halaman responsif di berbagai ukuran layar, termasuk perangkat mobile -->
+    
+    <title>Sistem Informasi Statistik - Provinsi Maluku Utara</title>
+    <!-- Judul halaman yang akan muncul di tab browser -->
+
+    <style>
+        /* ====== GAYA DASAR HALAMAN ====== */
+        body {
+            font-family: Arial, sans-serif; /* Mengatur jenis font teks */
+            margin: 0; /* Menghapus jarak tepi default browser */
+            background-color: #f8f9fa; /* Warna latar belakang halaman */
+        }
+
+        /* ====== BAGIAN HEADER DAN LOGO ====== */
+        header {
+            display: flex; /* Menyusun elemen di dalamnya secara horizontal */
+            align-items: center; /* Menyelaraskan logo dan teks secara vertikal */
+            border-bottom: 2px solid #004080; /* Garis bawah biru tua */
+            background-color: #ffffff; /* Warna putih pada header */
+            padding: 15px 40px; /* Jarak dalam header */
+        }
+
+        header img {
+            max-width: 90px; /* Lebar maksimum logo */
+            height: auto; /* Tinggi menyesuaikan proporsional */
+            margin-right: 20px; /* Jarak antara logo dan teks */
+        }
+
+        header h1 {
+            font-size: 24px; /* Ukuran huruf judul utama */
+            margin: 0;
+            color: #002b5c; /* Warna teks biru tua */
+        }
+
+        header h2 {
+            font-size: 18px; /* Ukuran teks subjudul */
+            font-style: italic; /* Huruf miring */
+            margin: 0;
+            color: #444; /* Warna abu-abu */
+        }
+
+        /* ====== MENU NAVIGASI ====== */
+        nav {
+            background-color: #004080; /* Warna latar biru tua */
+            color: white;
+            display: flex;
+            justify-content: center; /* Teks menu berada di tengah */
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white; /* Warna teks menu */
+            text-decoration: none; /* Menghapus garis bawah tautan */
+            padding: 10px 20px; /* Jarak dalam setiap tombol menu */
+            font-weight: bold;
+            transition: background 0.3s; /* Efek transisi saat di-hover */
+        }
+
+        nav a:hover {
+            background-color: #0066cc; /* Warna biru muda saat kursor diarahkan */
+        }
+
+        /* ====== KONTAINER UTAMA ====== */
+        .container {
+            border: 1px solid #000; /* Garis tepi hitam */
+            margin: 30px 40px; /* Jarak dari tepi layar */
+            background-color: #fff; /* Warna putih untuk konten utama */
+            padding: 20px;
+        }
+
+        /* ====== STRUKTUR DUA KOLOM (INFO + TABEL) ====== */
+        .content {
+            display: flex; /* Menyusun dua kolom secara horizontal */
+            gap: 20px; /* Jarak antar kolom */
+        }
+
+        /* Kolom kiri (Informasi Umum) */
+        .info {
+            width: 35%; /* Lebar kolom kiri */
+            border-right: 1px solid #000; /* Garis pemisah kolom */
+            padding-right: 20px;
+        }
+
+        .info h3 {
+            background-color: #e0e0e0; /* Warna latar abu-abu muda */
+            padding: 5px;
+            margin-top: 0;
+        }
+
+        /* Kolom kanan (Tabel Data) */
+        .table-container {
+            width: 65%; /* Lebar kolom kanan */
+        }
+
+        .table-container h3 {
+            background-color: #d3d3d3; /* Warna judul tabel */
+            text-align: center;
+            padding: 8px;
+            margin-top: 0;
+        }
+
+        /* ====== TABEL DATA ====== */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Menghilangkan jarak antar border */
+        }
+
+        th, td {
+            border: 1px solid #555; /* Garis tabel abu-abu */
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #efefef; /* Latar header tabel */
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9; /* Baris genap berwarna abu muda */
+        }
+
+        /* ====== FOOTER ====== */
+        footer {
+            text-align: center;
+            background-color: #004080;
+            color: white;
+            padding: 10px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ====== HEADER HALAMAN ====== -->
+    <header>
+        <!-- Logo Provinsi -->
+        <img src="Maluku Utara.png" alt="Lambang Provinsi Maluku Utara">
+        
+        <!-- Judul dan Subjudul -->
+        <div>
+            <h1>SISTEM INFORMASI STATISTIK</h1>
+            <h2>PROVINSI MALUKU UTARA</h2>
+        </div>
+    </header>
+
+    <!-- ====== MENU NAVIGASI ====== -->
+    <nav>
+        <!-- Setiap <a> adalah tombol menuju halaman lain -->
+        <a href="Coba1L.html">Beranda</a>
+        <a href="profil.html">Profil Daerah</a>
+        <a href="#">Data Penduduk</a>
+        <a href="#">Kemiskinan</a>
+        <a href="#">Ekonomi</a>
+        <a href="#">Pendidikan</a>
+        <a href="Pariwisata.html">Pariwisata</a>
+        <a href="#">Kontak</a>
+    </nav>
+
+    <!-- ====== KONTEN UTAMA ====== -->
+    <div class="container">
+        <div class="content">
+            <!-- Kolom Kiri: Informasi Umum -->
+            <div class="info">
+                <h3>Informasi</h3>
+                <p>Provinsi Maluku Utara merupakan salah satu provinsi di Indonesia bagian timur dengan luas wilayah sekitar 31.982 km². 
+                Perekonomian daerah ini didominasi oleh sektor pertanian, perikanan, pertambangan, dan pariwisata. 
+                Kota Ternate dan Tidore Kepulauan menjadi pusat pertumbuhan utama wilayah ini.</p>
+            </div>
+
+            <!-- Kolom Kanan: Tabel Data Kemiskinan -->
+            <div class="table-container">
+                <h3>Tabel Penduduk Miskin 2025</h3>
+                <table>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Kabupaten/Kota</th>
+                        <th>Persentase Penduduk Miskin</th>
+                        <th>Jumlah Penduduk Miskin (ribu jiwa)</th>
+                        <th>Garis Kemiskinan (Rp/Kapita/Bulan)</th>
+                    </tr>
+                    <!-- Data tabel disusun per baris sesuai kabupaten/kota -->
+                    <tr><td>1</td><td>Halmahera Barat</td><td>7,90</td><td>9,69</td><td>525,33</td></tr>
+                    <tr><td>2</td><td>Halmahera Tengah</td><td>9,16</td><td>5,61</td><td>647,98</td></tr>
+                    <tr><td>3</td><td>Kepulauan Sula</td><td>7,65</td><td>8,05</td><td>529,75</td></tr>
+                    <tr><td>4</td><td>Halmahera Selatan</td><td>4,81</td><td>11,78</td><td>512,22</td></tr>
+                    <tr><td>5</td><td>Halmahera Utara</td><td>4,35</td><td>8,84</td><td>490,22</td></tr>
+                    <tr><td>6</td><td>Halmahera Timur</td><td>10,54</td><td>11,05</td><td>705,73</td></tr>
+                    <tr><td>7</td><td>Pulau Morotai</td><td>4,49</td><td>3,29</td><td>494,26</td></tr>
+                    <tr><td>8</td><td>Pulau Taliabu</td><td>6,63</td><td>3,70</td><td>574,24</td></tr>
+                    <tr><td>9</td><td>Ternate</td><td>3,34</td><td>8,51</td><td>753,05</td></tr>
+                    <tr><td>10</td><td>Tidore Kepulauan</td><td>6,54</td><td>6,73</td><td>643,29</td></tr>
+                </table>
+            </div>
+        </di

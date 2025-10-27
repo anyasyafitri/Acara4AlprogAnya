@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pariwisata - Provinsi Maluku Utara</title>
+    <style>
+        /* === Gaya Umum Halaman === */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f9fa;
+        }
+
+        /* === Bagian Header === */
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #004080;
+            background-color: #ffffff;
+            padding: 15px 40px;
+        }
+
+        header img {
+            max-width: 90px;
+            height: auto;
+            margin-right: 20px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin: 0;
+            color: #002b5c;
+        }
+
+        header h2 {
+            font-size: 18px;
+            font-style: italic;
+            margin: 0;
+            color: #444;
+        }
+
+        /* === Navigasi Menu === */
+        nav {
+            background-color: #004080;
+            color: white;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #0066cc;
+        }
+
+        /* === Kontainer Isi Halaman === */
+        .container {
+            margin: 30px 60px;
+            background-color: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #004080;
+            border-bottom: 2px solid #004080;
+            padding-bottom: 5px;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        /* === Kartu Destinasi Wisata === */
+        .destinasi {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #f1f5fb;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .card h4 {
+            margin: 10px;
+            color: #003366;
+        }
+
+        .card p {
+            margin: 0 10px 15px 10px;
+            font-size: 14px;
+        }
+
+        /* === Bagian Footer === */
+        footer {
+            text-align: center;
+            background-color: #004080;
+            color: white;
+            padding: 10px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ================== HEADER ================== -->
+    <header>
+        <img src="Maluku Utara.png" alt="Lambang Provinsi Maluku Utara">
+        <div>
+            <h1>SISTEM INFORMASI STATISTIK</h1>
+            <h2>PROVINSI MALUKU UTARA</h2>
+        </div>
+    </header>
+
+    <!-- ================== MENU NAVIGASI ================== -->
+    <nav>
+        <a href="Coba1L.html">Beranda</a>
+        <a href="profil.html">Profil Daerah</a>
+        <a href="data_penduduk.html">Data Penduduk</a>
+        <a href="kemiskinan.html">Kemiskinan</a>
+        <a href="ekonomi.html">Ekonomi</a>
+        <a href="pendidikan.html">Pendidikan</a>
+        <a href="pariwisata.html">Pariwisata</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <!-- ================== ISI UTAMA PARIWISATA ================== -->
+    <div class="container">
+        <h2>Pariwisata Provinsi Maluku Utara</h2>
+        <p>Provinsi <b>Maluku Utara</b> merupakan salah satu destinasi wisata unggulan di kawasan timur Indonesia. 
+        Dikenal dengan keindahan alamnya yang masih alami, provinsi ini menawarkan pesona wisata bahari, sejarah, dan budaya yang unik. 
+        Berbagai pulau, pantai, dan peninggalan kerajaan Islam di masa lalu menjadi daya tarik utama bagi wisatawan domestik maupun mancanegara.</p>
+
+        <h3>Destinasi Wisata Unggulan</h3>
+        <div class="destinasi">
+            <!-- Kartu Wisata 1 -->
+            <div class="card">
+                <img src="gamalama.jpeg" alt="Gunung Gamalama">
+                <h4>Gunung Gamalama</h4>
+                <p>Gunung berapi aktif yang menjadi ikon Pulau Ternate. Dikelilingi hutan tropis dan panorama laut yang indah, 
+                cocok untuk pendakian dan fotografi alam.</p>
+            </div>
+
+            <!-- Kartu Wisata 2 -->
+            <div class="card">
+                <img src="danau_tolire.jpeg" alt="Danau Tolire">
+                <h4>Danau Tolire</h4>
+                <p>Terletak di kaki Gunung Gamalama, danau ini terkenal dengan legenda rakyatnya dan air yang berwarna hijau tua. 
+                Menjadi tempat wisata favorit warga Ternate.</p>
+            </div>
+
+            <!-- Kartu Wisata 3 -->
+            <div class="card">
+                <img src="kepulauan_widi.jpeg" alt="Kepulauan Widi">
+                <h4>Kepulauan Widi</h4>
+                <p>Salah satu surga tersembunyi Indonesia, memiliki lebih dari 90 pulau kecil dengan pasir putih dan air sebening kristal. 
+                Cocok untuk snorkeling dan diving.</p>
+            </div>
+
+            <!-- Kartu Wisata 4 -->
+            <div class="card">
+                <img src="kesultanan_ternate.jpeg" alt="Kesultanan Ternate">
+                <h4>Kesultanan Ternate</h4>
+                <p>Bangunan bersejarah peninggalan salah satu kerajaan Islam tertua di Nusantara. 
+                Kini menjadi museum budaya dan tempat wisata edukatif.</p>
+            </div>
+        </div>
+
+        <h3>Pengembangan Pariwisata</h3>
+        <p>Pemerintah Provinsi Maluku Utara terus mengembangkan sektor pariwisata melalui peningkatan infrastruktur, promosi wisata bahari, 
+        serta pelestarian budaya lokal. Dengan dukungan masyarakat dan investor, Maluku Utara diharapkan menjadi destinasi unggulan berbasis alam dan budaya di kawasan Indonesia Timur.</p>
+    </div>
+
+    <!-- ================== FOOTER ================== -->
+    <footer>
+        © 2025 Sistem Informasi Statistik - Provinsi Maluku Utara
+    </footer>
+</body>
+</html>
